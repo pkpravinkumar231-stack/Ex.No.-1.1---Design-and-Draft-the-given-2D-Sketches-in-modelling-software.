@@ -1,125 +1,148 @@
-# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+
+# Ex.No.-1.1 - Design and Draft the Given 2D Sketch in Modelling Software
 
 ## AIM
 
-To sketch the given drawing with dimensions using fusion 360 tool.
+To sketch the given drawing with dimensions using Fusion 360 tool.
 
 ## REQUIREMENTS
 
-  1. Autodesk fusion 360
-  2. Windows 10
-  3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
-  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-
+1. Autodesk Fusion 360
+2. Windows 10
+3. 16 GB of RAM (Integrated graphics recommend 2 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload.
 
 ## PROCEDURE
 
-**1. Opening the Software**
+### Step 1: Create the Front View
 
-1. First, Autodesk Fusion 360 software is opened on the computer.
-2. A new design file is created by selecting the New Design option.
-3. The Create Sketch option is selected from the toolbar.
-4. The XY plane is selected to start drawing the given mechanical component.
+1. Open the CAD software.
+2. Select the Front View plane.
 
-**2. Drawing the Upper Circular Feature**
+![image alt]()
 
-5. The Circle (C) tool is selected from the Sketch toolbar.
-6. An outer circle of diameter Ø32 mm is drawn at the upper portion of the component.
-7. Another concentric circle of diameter Ø20 mm is drawn to create the inner circular feature.
-8. The required dimensions are applied using the Sketch Dimension (D) tool.
+3. Click on the Sketch option to start a new 2D sketch.
 
-**3. Drawing the Side Circular Features**
+### Step 2: Create the Centre Profile
 
-9. The Circle tool is selected to draw the left-side circular feature.
-10. The outer circle of radius R10 mm and the inner circle of radius R7 mm are drawn according to the given drawing.
-11. The right-side circular feature is drawn in the same manner.
-12. The horizontal distance of 47 mm is maintained between the two side circular centres.
-13. The required dimensions are applied using the Sketch Dimension tool.
+1. Select the Circle tool and draw a circle at the centre with a diameter of Ø40 mm.
 
-**4. Drawing the Bottom Circular Feature**
+![image alt]()
 
-14. The Circle tool is selected to draw the bottom circular feature at the centre of the component.
-15. An outer circle of diameter Ø20 mm and an inner circle of diameter Ø10 mm are drawn.
-16. The bottom circular feature is positioned according to the given engineering drawing.
-17. The required dimensions are applied to maintain the correct position and size.
+2. Draw a small circle with a radius of R6 mm.
+3. Select the Circular Pattern.
 
-**5. Creating the Outer Curved Profile**
+![image alt]()
 
-18. The Arc tool is selected from the Sketch toolbar.
-19. The upper connecting curved profiles are drawn between the top circular feature and the side circular features.
-20. The required radius dimensions of R64 mm are applied to the upper side curves.
-21. The lower connecting curved profiles are drawn between the two side circular features and the bottom circular feature.
-22. The required radius dimensions of R20 mm and R10 mm are applied wherever specified in the drawing.
+4. Set the number of instances to 6 and arrange the circles equally around the centre.
+5. Use the Trim command to remove the unwanted portions and form the six-lobed centre profile.
 
-**6. Creating the Central Decorative Profile**
+![image alt]()
 
-23. The Line and Arc tools are selected to create the central decorative profile.
-24. The required curved portions are drawn around the centre of the component.
-25. The radius dimension of R6 mm is applied to the required curved portions.
-26. The Trim (T) tool is used to remove unwanted portions and obtain the required central profile.
+### Step 3: Create the Top Circles
 
-**7. Applying Dimensions**
+1. Draw two concentric circles at the top of the vertical centreline.
+2. Set the inner circle diameter to Ø20 mm.
+3. Set the outer circle diameter to Ø32 mm.
 
-27. The Sketch Dimension (D) tool is selected from the toolbar.
-28. The required diameter dimensions are applied to all circular features.
-29. The specified radius dimensions are applied to the curved profiles.
-30. The horizontal and vertical distances are entered according to the given engineering drawing.
-31. The overall vertical dimensions of 65 mm, 26 mm and 24 mm are applied and checked.
+### Step 4: Create the Bottom Circles
 
-**8. Modifying the Sketch**
+1. Draw two concentric circles at the bottom of the vertical centreline.
+2. Set the outer circle diameter to Ø20 mm.
+3. Set the inner circle diameter to Ø10 mm.
 
-32. The Trim (T) tool is used to remove unwanted lines, arcs and overlapping portions.
-33. The Fillet tool is selected to create smooth rounded connections wherever required.
-34. Suitable sketch constraints are applied to maintain the required geometrical relationships.
-35. The sketch is modified wherever necessary to obtain the correct component profile.
+### Step 5: Create the Left and Right Side Circles
 
-**9. Checking and Measuring the Sketch**
+1. Select the Circle tool and draw two concentric circles on the left side.
+2. Set the inner circle radius to R7 mm.
+3. Set the outer circle radius to R10 mm.
+4. Repeat the same procedure on the right side.
+5. Ensure that both side profiles are properly positioned.
 
-36. The Inspect menu is selected from the toolbar.
-37. The Measure option is selected.
-38. The required geometrical elements are selected to measure their dimensions.
-39. The measured dimensions are compared with the values given in the engineering drawing.
-40. Any dimensional errors are corrected using the Sketch Dimension and modification tools.
+### Step 6: Create the Main Centre Reference Circle
 
-**10. Completing the Sketch**
+1. Select the Circle tool and draw a circle with a diameter of Ø66 mm at the centre.
+2. Draw a larger circle with a radius of R64 mm.
 
-41. The completed sketch is checked carefully to ensure that all circular features, curved profiles and dimensions are correct.
-42. The Finish Sketch option is selected to complete the 2D sketch.
-43. The completed design is saved using the Save option in Autodesk Fusion 360.
+### Step 7: Create the Upper Connecting Profile
 
-**11. Creating the Engineering Drawing**
+1. Use the R64 mm circle to create the upper connecting curves.
+2. Apply tangent constraints between the upper outer circle and the R64 mm curve.
 
-44. After finishing the sketch, the workspace is switched from Design to Drawing.
-45. The Drawing option is selected from the Design menu.
-46. The From Design option is selected to create a drawing of the completed component.
-47. In the Create Drawing window, Full Assembly is selected under Reference.
-48. Under Destination, Create New is selected for the drawing.
-49. The template is selected as From Scratch.
-50. The drawing standard is set to ISO.
-51. The unit is selected as millimetres (mm).
-52. The sheet size is selected as A3 (420 mm × 297 mm).
-53. The OK button is clicked to create the drawing sheet.
+![image alt]()
 
-**12. Placing the Drawing View**
+3. Ensure that both curves touch smoothly.
+4. Use the Trim command to remove the unwanted portions.
 
-54. The drawing workspace opens with the selected drawing sheet.
-55. The required view of the completed component is placed on the drawing sheet.
-56. The ISO standard is used to obtain the required drawing view.
-57. The position and scale of the drawing view are adjusted to fit the sheet properly.
-58. The required dimensions are checked to ensure that the drawing represents the completed component correctly.
+![image alt]()
 
-**13. Saving the Final Drawing**
+### Step 8: Create the Left-Side Connecting Profile
 
-59. The completed engineering drawing is checked carefully for its shape, dimensions and drawing view.
-60. The final drawing is saved in Autodesk Fusion 360 for future reference.
+1. Draw an arc with a radius of R20 mm.
+2. Apply tangent constraints between the main outer circle and the left outer profile.
 
+![image alt]()
 
+3. Ensure that both curves connect smoothly.
+4. Use the Trim command to remove the extra portions.
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+![image alt]()
+
+### Step 9: Create the Lower Connecting Profile
+
+1. Draw another arc with a radius of R20 mm to connect the left outer profile with the bottom outer profile.
+2. Apply the required tangent constraints.
+3. Use the Trim command to remove the unwanted portions.
+
+![image alt]()
+
+### Step 10: Create the Right-Side Profile Using Mirror
+
+1. Select the completed left-side connecting profile.
+2. Choose the Mirror command.
+
+![image alt]()
+
+3. Select the vertical centre line as the mirror axis.
+
+![image alt]()
+
+4. Create the corresponding profile on the right side.
+5. Trim all unnecessary lines and curves.
+
+![image alt]()
+
+6. Ensure that both sides are symmetrical.
+
+### Step 11: Complete the 2D Sketch
+
+1. Check all circles, arcs and curved profiles.
+2. Remove extra and overlapping lines using the Trim command.
+
+![image alt]()
+
+3. Ensure that the outer profile is properly connected.
+4. Finish the 2D sketch.
+
+![image alt]()
+
+### Step 12: Create the 3D Model Using Extrude
+
+1. Select the completed 2D sketch.
+2. Click on the Extrude command.
+
+![image alt]()
+
+3. Enter the required extrusion thickness.
+
+![image alt]()
 
 ## OUTPUT
-![image](https://github.com/pkpravinkumar231-stack/Ex.No.-1.1---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/e286e3006bbbb117f86b02a0ce858a2ee1bc7ddd/WhatsApp%20Image%202026-10-13%20at%209.46.39%20PM.jpeg)
+
+![image alt]()
+
+![image alt]()
 
 ## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
+
+Thus, the given sketch is drawn and drafted using Fusion 360 tool.
